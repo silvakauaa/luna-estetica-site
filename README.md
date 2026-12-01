@@ -4,6 +4,8 @@
 
 Site para clínica de estética com tratamentos, resultados, depoimentos e agendamento.
 
+[![Ver site no ar](https://img.shields.io/badge/Ver_site_no_ar-5ec4a3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://silvakauaa.github.io/luna-estetica-site/)
+
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
 
 </div>
